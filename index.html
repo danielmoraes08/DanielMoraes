@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfólio de Daniel Moraes - Desenvolvedor de Sistemas | Java | PHP | MySQL | Firebase">
+    <title>Daniel Moraes | Desenvolvedor de Sistemas</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="apple-touch-icon" href="favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <canvas id="particles"></canvas>
+    <div class="bg-grid"></div>
+    <div class="bg-glow"></div>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">
+                <span class="logo-bracket">&lt;</span>DM<span class="logo-bracket">/&gt;</span>
+            </a>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link active" data-i18n="nav.home">Início</a></li>
+                <li><a href="#about" class="nav-link" data-i18n="nav.about">Sobre</a></li>
+                <li><a href="#education" class="nav-link" data-i18n="nav.education">Formação</a></li>
+                <li><a href="#skills" class="nav-link" data-i18n="nav.skills">Skills</a></li>
+                <li><a href="#projects" class="nav-link" data-i18n="nav.projects">Projetos</a></li>
+                <li><a href="#certifications" class="nav-link" data-i18n="nav.certifications">Certificações</a></li>
+                <li><a href="#contact" class="nav-link" data-i18n="nav.contact">Contato</a></li>
+            </ul>
+            <div class="nav-actions">
+                <div class="lang-switcher" role="group" aria-label="Language">
+                    <button class="lang-btn active" data-lang="pt" aria-label="Português">PT</button>
+                    <span class="lang-sep">/</span>
+                    <button class="lang-btn" data-lang="en" aria-label="English">EN</button>
+                </div>
+                <button class="nav-toggle" id="nav-toggle" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <p class="hero-greeting" data-i18n="hero.greeting">Olá, eu sou</p>
+                <h1 class="hero-title">
+                    Daniel <span class="gradient-text">Moraes</span>
+                </h1>
+                <div class="hero-subtitle">
+                    <span class="typed-prefix">&gt;</span>
+                    <span id="typed-text"></span><span class="cursor-blink">|</span>
+                </div>
+                <p class="hero-description" data-i18n="hero.description">
+                    "Coding the future, one line at a time."
+                    <br>
+                    Estudante de Desenvolvimento de Sistemas em busca da minha primeira
+                    oportunidade na área de tecnologia para desenvolver minhas habilidades
+                    e crescer profissionalmente.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">
+                        <i class="fas fa-code"></i> <span data-i18n="hero.btn.projects">Ver Projetos</span>
+                    </a>
+                    <a href="Curriculo.html" target="_blank" class="btn btn-secondary">
+                        <i class="fas fa-file-lines"></i> <span data-i18n="hero.btn.cv">Currículo</span>
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">
+                        <i class="fas fa-paper-plane"></i> <span data-i18n="hero.btn.contact">Entrar em Contato</span>
+                    </a>
+                </div>
+                <div class="hero-socials">
+                    <a href="https://github.com/danielmoraes08" target="_blank" rel="noopener" aria-label="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/danielmoraes08/" target="_blank" rel="noopener" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="mailto:danibm2008@gmail.com" aria-label="Email">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                    <a href="tel:+5511972202090" aria-label="Phone">
+                        <i class="fas fa-phone"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="code-window">
+                    <div class="code-header">
+                        <span class="code-dot red"></span>
+                        <span class="code-dot yellow"></span>
+                        <span class="code-dot green"></span>
+                        <span class="code-filename">daniel.js</span>
+                    </div>
+                    <pre class="code-content"><code><span class="code-keyword">const</span> <span class="code-var">developer</span> = {
+  <span class="code-prop" data-i18n="code.k.name">nome</span>: <span class="code-string">'Daniel Moraes'</span>,
+  <span class="code-prop" data-i18n="code.k.role">cargo</span>: <span class="code-string" data-i18n="code.v.role">'Desenvolvedor de Sistemas'</span>,
+  <span class="code-prop" data-i18n="code.k.location">local</span>: <span class="code-string">'São Paulo, BR'</span>,
+  <span class="code-prop" data-i18n="code.k.education">formacao</span>: <span class="code-string">'Etec de Cotia'</span>,
+  <span class="code-prop">stack</span>: [
+    <span class="code-string">'Java'</span>, <span class="code-string">'JavaScript'</span>,
+    <span class="code-string">'MySQL'</span>, <span class="code-string">'Firebase'</span>,
+    <span class="code-string">'HTML'</span>, <span class="code-string">'CSS'</span>
+  ],
+  <span class="code-prop" data-i18n="code.k.langs">idiomas</span>: [<span class="code-string">'PT-BR'</span>, <span class="code-string">'EN'</span>],
+  <span class="code-prop" data-i18n="code.k.seeking">buscandoEstagio</span>: <span class="code-keyword">true</span>
+};</code></pre>
+                </div>
+            </div>
+        </div>
+        <a href="#about" class="scroll-indicator" aria-label="Scroll down">
+            <i class="fas fa-chevron-down"></i>
+        </a>
+    </section>
+
+    <section id="about" class="section about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">01.</span>
+                <h2 class="section-title" data-text="Sobre mim" data-i18n="about.title" data-i18n-attr="data-text">Sobre mim</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p data-i18n="about.p1">
+                        Sou o <strong>Daniel Moraes</strong>, estou cursando o
+                        <strong>Técnico em Desenvolvimento de Sistemas</strong> na
+                        <strong>Etec de Cotia</strong>.
+                    </p>
+                    <p data-i18n="about.p2">
+                        Estou em busca da minha primeira oportunidade na área de tecnologia
+                        para desenvolver minhas habilidades. Meu objetivo é ganhar experiência
+                        prática, contribuir com projetos desafiadores e crescer profissionalmente
+                        na área de desenvolvimento de software, tanto no
+                        <strong>Back-End</strong> quanto no <strong>Front-End</strong>,
+                        criando soluções reais.
+                    </p>
+                    <p data-i18n="about.p3">
+                        Sou movido por <strong>dedicação</strong>, <strong>responsabilidade</strong>
+                        e uma forte vontade de evoluir constantemente. Acredito no uso inteligente
+                        de ferramentas de <strong>IA</strong> como apoio ao desenvolvimento para
+                        entregar projetos com mais qualidade e eficiência.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <span class="stat-number" data-target="6">0</span>
+                            <span class="stat-label" data-i18n="about.stat.certs">Certificações</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number" data-target="8">0</span>
+                            <span class="stat-label" data-i18n="about.stat.tech">Tecnologias</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number" data-target="100">0</span><span class="stat-suffix">%</span>
+                            <span class="stat-label" data-i18n="about.stat.willing">Vontade de Aprender</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-card">
+                    <div class="profile-glow"></div>
+                    <div class="profile-content">
+                        <div class="profile-avatar">
+                            <img src="cara%20mais%20bonito%20do%20mundo.jpeg" alt="Daniel Moraes">
+                        </div>
+                        <h3>Daniel Moraes</h3>
+                        <p class="profile-role">System Developer</p>
+                        <ul class="profile-info">
+                            <li><i class="fas fa-graduation-cap"></i> <span data-i18n="profile.education">Téc. em Desenvolvimento</span></li>
+                            <li><i class="fas fa-map-marker-alt"></i> São Paulo, BR</li>
+                            <li><i class="fas fa-phone"></i> (11) 97220-2090</li>
+                            <li><i class="fas fa-envelope"></i> danibm2008@gmail.com</li>
+                            <li><i class="fas fa-briefcase"></i> <span data-i18n="profile.internship">Em busca de estágio</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="education" class="section education">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">02.</span>
+                <h2 class="section-title" data-text="Formação" data-i18n="education.title" data-i18n-attr="data-text">Formação</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="timeline">
+                <article class="timeline-item">
+                    <div class="timeline-marker">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <div class="timeline-card">
+                        <div class="timeline-meta">
+                            <span class="timeline-date" data-i18n="education.date">Jan 2024 — Dez 2026</span>
+                            <span class="timeline-tag" data-i18n="education.tag">Em andamento</span>
+                        </div>
+                        <h3 data-i18n="education.degree">Técnico em Desenvolvimento de Sistemas</h3>
+                        <p class="timeline-place">Etec de Cotia</p>
+                        <p class="timeline-desc" data-i18n="education.desc">
+                            Formação técnica integrada com foco em programação back-end e front-end,
+                            banco de dados, análise de sistemas, lógica de programação e desenvolvimento
+                            de aplicações web completas.
+                        </p>
+                        <ul class="timeline-topics">
+                            <li data-i18n="education.topic1">Programação Orientada a Objetos</li>
+                            <li data-i18n="education.topic2">Banco de Dados</li>
+                            <li data-i18n="education.topic3">Análise de Sistemas</li>
+                            <li data-i18n="education.topic4">Desenvolvimento Web</li>
+                        </ul>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="section skills">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">03.</span>
+                <h2 class="section-title" data-text="Habilidades" data-i18n="skills.title" data-i18n-attr="data-text">Habilidades</h2>
+                <div class="section-line"></div>
+            </div>
+            <p class="section-subtitle" data-i18n="skills.subtitle">Tecnologias e ferramentas com as quais trabalho</p>
+            <div class="skills-grid">
+                <div class="skill-card" data-skill="Java">
+                    <div class="skill-icon"><i class="fab fa-java"></i></div>
+                    <h3>Java</h3>
+                    <p data-i18n="skills.java.desc">Construção de APIs, testes e estruturas de dados</p>
+                    <div class="skill-bar"><div class="skill-progress" style="--progress: 80%"></div></div>
+                </div>
+                <div class="skill-card" data-skill="JavaScript">
+                    <div class="skill-icon"><i class="fab fa-js"></i></div>
+                    <h3>JavaScript</h3>
+                    <p data-i18n="skills.js.desc">Páginas dinâmicas e lógica do lado do cliente</p>
+                    <div class="skill-bar"><div class="skill-progress" style="--progress: 75%"></div></div>
+                </div>
+                <div class="skill-card" data-skill="HTML5">
+                    <div class="skill-icon"><i class="fab fa-html5"></i></div>
+                    <h3>HTML5</h3>
+                    <p data-i18n="skills.html.desc">Estruturação semântica de páginas</p>
+                    <div class="skill-bar"><div class="skill-progress" style="--progress: 90%"></div></div>
+                </div>
+                <div class="skill-card" data-skill="CSS3">
+                    <div class="skill-icon"><i class="fab fa-css3-alt"></i></div>
+                    <h3>CSS3</h3>
+                    <p data-i18n="skills.css.desc">Responsividade com mobile first</p>
+                    <div class="skill-bar"><div class="skill-progress" style="--progress: 85%"></div></div>
+                </div>
+                <div class="skill-card" data-skill="MySQL">
+                    <div class="skill-icon"><i class="fas fa-database"></i></div>
+                    <h3>SQL & MySQL</h3>
+                    <p data-i18n="skills.sql.desc">Modelagem, consultas e gerenciamento de dados</p>
+                    <div class="skill-bar"><div class="skill-progress" style="--progress: 80%"></div></div>
+                </div>
+                <div class="skill-card" data-skill="Firebase">
+                    <div class="skill-icon"><i class="fas fa-fire"></i></div>
+                    <h3>Firebase / NoSQL</h3>
+                    <p data-i18n="skills.firebase.desc">Realtime Database, autenticação e regras de segurança</p>
+                    <div class="skill-bar"><div class="skill-progress" style="--progress: 75%"></div></div>
+                </div>
+                <div class="skill-card" data-skill="Git">
+                    <div class="skill-icon"><i class="fab fa-git-alt"></i></div>
+                    <h3>Git & GitHub</h3>
+                    <p data-i18n="skills.git.desc">Versionamento e colaboração em código</p>
+                    <div class="skill-bar"><div class="skill-progress" style="--progress: 75%"></div></div>
+                </div>
+                <div class="skill-card" data-skill="AI">
+                    <div class="skill-icon"><i class="fas fa-microchip"></i></div>
+                    <h3>AI Assistant</h3>
+                    <p data-i18n="skills.ai.desc">Uso de IA como apoio no desenvolvimento</p>
+                    <div class="skill-bar"><div class="skill-progress" style="--progress: 80%"></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section projects">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">04.</span>
+                <h2 class="section-title" data-text="Projetos" data-i18n="projects.title" data-i18n-attr="data-text">Projetos</h2>
+                <div class="section-line"></div>
+            </div>
+            <p class="section-subtitle" data-i18n="projects.subtitle">Trabalhos que desenvolvi durante meus estudos</p>
+
+            <article class="project-featured project-saas">
+                <div class="featured-tag">
+                    <span class="pulse-dot"></span> <span data-i18n="proj.pastoreai.tag">SaaS em Produção</span>
+                </div>
+                <div class="featured-grid">
+                    <div class="featured-content">
+                        <span class="featured-year">pastoreai.com.br</span>
+                        <h3 class="featured-title">Pastoreai</h3>
+                        <p class="featured-subtitle" data-i18n="proj.pastoreai.subtitle">
+                            SaaS de inteligência artificial para pastores
+                        </p>
+                        <p class="featured-desc" data-i18n="proj.pastoreai.desc">
+                            Desenvolvi e lancei MVPs SaaS de ponta a ponta, com foco em
+                            prototipação rápida e iteração contínua. Transformei ideias
+                            de produto em soluções funcionais, priorizando velocidade,
+                            performance e usabilidade.
+                        </p>
+                        <ul class="featured-features">
+                            <li><i class="fas fa-check"></i> <span data-i18n="proj.pastoreai.f1">Aplicação full-stack com Next.js, PostgreSQL, Prisma e NeonDB</span></li>
+                            <li><i class="fas fa-check"></i> <span data-i18n="proj.pastoreai.f2">Integração com APIs da OpenAI e Anthropic</span></li>
+                            <li><i class="fas fa-check"></i> <span data-i18n="proj.pastoreai.f3">Desenvolvimento acelerado com Cursor e Claude</span></li>
+                            <li><i class="fas fa-check"></i> <span data-i18n="proj.pastoreai.f4">Containerização com Docker e versionamento com Git</span></li>
+                            <li><i class="fas fa-check"></i> <span data-i18n="proj.pastoreai.f5">Deploy e escalabilidade serverless na Vercel</span></li>
+                        </ul>
+                        <ul class="project-tags featured-tags">
+                            <li>Next.js</li>
+                            <li>PostgreSQL</li>
+                            <li>Prisma</li>
+                            <li>NeonDB</li>
+                            <li>OpenAI</li>
+                            <li>Anthropic</li>
+                            <li>Docker</li>
+                            <li>Vercel</li>
+                        </ul>
+                        <a href="https://pastoreai.com.br" target="_blank" rel="noopener" class="btn btn-primary btn-featured">
+                            <i class="fas fa-external-link-alt"></i> <span data-i18n="proj.visit">Visitar Site</span>
+                        </a>
+                    </div>
+                    <div class="featured-visual">
+                        <div class="featured-mockup mockup-browser">
+                            <div class="mockup-header">
+                                <span class="code-dot red"></span>
+                                <span class="code-dot yellow"></span>
+                                <span class="code-dot green"></span>
+                                <span class="mockup-url">
+                                    <i class="fas fa-lock"></i> pastoreai.com.br
+                                </span>
+                            </div>
+                            <div class="mockup-saas">
+                                <div class="saas-logo">
+                                    <i class="fas fa-dove"></i>
+                                    <span>Pastoreai</span>
+                                </div>
+                                <h4 class="saas-headline" data-i18n="proj.pastoreai.headline">Inteligência artificial<br>para o seu ministério</h4>
+                                <p class="saas-sub" data-i18n="proj.pastoreai.subline">Sermões, estudos e devocionais com IA</p>
+                                <div class="saas-prompt">
+                                    <div class="prompt-line">
+                                        <span class="prompt-icon">&gt;</span>
+                                        <span class="prompt-text" data-i18n="proj.pastoreai.prompt">Gerar reflexão sobre Salmos 23</span>
+                                        <span class="prompt-cursor">|</span>
+                                    </div>
+                                    <div class="prompt-response">
+                                        <span class="response-line w-90"></span>
+                                        <span class="response-line w-75"></span>
+                                        <span class="response-line w-95"></span>
+                                        <span class="response-line w-60"></span>
+                                    </div>
+                                </div>
+                                <div class="saas-stack">
+                                    <span class="stack-chip">Next.js</span>
+                                    <span class="stack-chip">AI</span>
+                                    <span class="stack-chip">Vercel</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <article class="project-featured">
+                <div class="featured-tag">
+                    <span class="pulse-dot"></span> <span data-i18n="proj.letcontrol.tag">Trabalho de Conclusão de Curso</span>
+                </div>
+                <div class="featured-grid">
+                    <div class="featured-content">
+                        <span class="featured-year">2026</span>
+                        <h3 class="featured-title">LetControl</h3>
+                        <p class="featured-subtitle" data-i18n="proj.letcontrol.subtitle">
+                            Sistema completo de monitoramento e controle de consumo
+                        </p>
+                        <p class="featured-desc" data-i18n="proj.letcontrol.desc">
+                            Desenvolvi o site completo do sistema com auxílio de IA, entregando uma
+                            interface web responsiva com dashboard de consumo em tempo real, gráficos
+                            de histórico e gerenciamento de dispositivos. Modelei e implementei o
+                            banco de dados no Firebase Realtime Database, estruturando regras de
+                            segurança para garantir isolamento de dados entre usuários. Integrei o
+                            front-end ao Firebase, conectando autenticação, leitura de dados do
+                            sensor e sistema de alertas automáticos com atualizações em tempo real.
+                        </p>
+                        <ul class="featured-features">
+                            <li><i class="fas fa-check"></i> <span data-i18n="proj.letcontrol.f1">Dashboard de consumo em tempo real</span></li>
+                            <li><i class="fas fa-check"></i> <span data-i18n="proj.letcontrol.f2">Gráficos de histórico e estatísticas</span></li>
+                            <li><i class="fas fa-check"></i> <span data-i18n="proj.letcontrol.f3">Autenticação e isolamento de usuários</span></li>
+                            <li><i class="fas fa-check"></i> <span data-i18n="proj.letcontrol.f4">Sistema de alertas automáticos</span></li>
+                            <li><i class="fas fa-check"></i> <span data-i18n="proj.letcontrol.f5">Interface responsiva (mobile first)</span></li>
+                        </ul>
+                        <ul class="project-tags featured-tags">
+                            <li>HTML</li>
+                            <li>CSS</li>
+                            <li>JavaScript</li>
+                            <li>Firebase</li>
+                            <li>Realtime DB</li>
+                            <li>AI Assistant</li>
+                        </ul>
+                        <a href="https://letcontrol.vercel.app" target="_blank" rel="noopener" class="btn btn-primary btn-featured">
+                            <i class="fas fa-external-link-alt"></i> <span data-i18n="proj.visit">Visitar Site</span>
+                        </a>
+                    </div>
+                    <div class="featured-visual">
+                        <div class="featured-mockup">
+                            <div class="mockup-header">
+                                <span class="code-dot red"></span>
+                                <span class="code-dot yellow"></span>
+                                <span class="code-dot green"></span>
+                                <span class="mockup-url">letcontrol.vercel.app</span>
+                            </div>
+                            <div class="mockup-body">
+                                <div class="mockup-row">
+                                    <i class="fas fa-bolt"></i>
+                                    <div class="mockup-bar"><div class="mockup-fill" style="--w: 78%"></div></div>
+                                    <span>78%</span>
+                                </div>
+                                <div class="mockup-row">
+                                    <i class="fas fa-tachometer-alt"></i>
+                                    <div class="mockup-bar"><div class="mockup-fill" style="--w: 52%"></div></div>
+                                    <span>52%</span>
+                                </div>
+                                <div class="mockup-row">
+                                    <i class="fas fa-chart-line"></i>
+                                    <div class="mockup-bar"><div class="mockup-fill" style="--w: 91%"></div></div>
+                                    <span>91%</span>
+                                </div>
+                                <div class="mockup-chart">
+                                    <span style="--h: 30%"></span>
+                                    <span style="--h: 55%"></span>
+                                    <span style="--h: 40%"></span>
+                                    <span style="--h: 75%"></span>
+                                    <span style="--h: 60%"></span>
+                                    <span style="--h: 85%"></span>
+                                    <span style="--h: 70%"></span>
+                                    <span style="--h: 95%"></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <div class="projects-grid projects-grid-single">
+                <article class="project-card project-highlight">
+                    <div class="project-header">
+                        <i class="fas fa-rocket project-folder"></i>
+                        <div class="project-links">
+                            <a href="https://github.com/danielmoraes08" target="_blank" rel="noopener" aria-label="See more">
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <h3 data-i18n="proj.more.title">Mais Projetos</h3>
+                    <p data-i18n="proj.more.desc">Confira meu perfil no GitHub para acompanhar todos os meus projetos e estudos em andamento. Novos repositórios chegando em breve!</p>
+                    <ul class="project-tags">
+                        <li data-i18n="proj.more.tag1">+ Projetos</li>
+                        <li data-i18n="proj.more.tag2">Em construção</li>
+                    </ul>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="certifications" class="section certifications">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">05.</span>
+                <h2 class="section-title" data-text="Certificações" data-i18n="certs.title" data-i18n-attr="data-text">Certificações</h2>
+                <div class="section-line"></div>
+            </div>
+            <p class="section-subtitle" data-i18n="certs.subtitle">Cursos e formações que concluí</p>
+            <div class="certs-grid">
+                <article class="cert-card">
+                    <div class="cert-icon"><i class="fab fa-java"></i></div>
+                    <div class="cert-info">
+                        <h3 data-i18n="certs.java1.title">Java: construindo APIs</h3>
+                        <p data-i18n="certs.java1.desc">Gerenciando e lidando com erros</p>
+                        <span class="cert-issuer">Alura</span>
+                    </div>
+                </article>
+                <article class="cert-card">
+                    <div class="cert-icon"><i class="fab fa-java"></i></div>
+                    <div class="cert-info">
+                        <h3 data-i18n="certs.java2.title">Java: testes e estrutura de dados</h3>
+                        <p data-i18n="certs.java2.desc">Trabalhando com testes e estruturas</p>
+                        <span class="cert-issuer">Alura</span>
+                    </div>
+                </article>
+                <article class="cert-card">
+                    <div class="cert-icon"><i class="fas fa-database"></i></div>
+                    <div class="cert-info">
+                        <h3>MySQL</h3>
+                        <p data-i18n="certs.sql.desc">Gerenciando e consultando dados</p>
+                        <span class="cert-issuer">Alura</span>
+                    </div>
+                </article>
+                <article class="cert-card">
+                    <div class="cert-icon"><i class="fab fa-html5"></i></div>
+                    <div class="cert-info">
+                        <h3 data-i18n="certs.html.title">HTML e CSS</h3>
+                        <p data-i18n="certs.html.desc">Responsividade com mobile first</p>
+                        <span class="cert-issuer">Alura</span>
+                    </div>
+                </article>
+                <article class="cert-card">
+                    <div class="cert-icon"><i class="fab fa-js"></i></div>
+                    <div class="cert-info">
+                        <h3>JavaScript</h3>
+                        <p data-i18n="certs.js.desc">Construindo páginas dinâmicas</p>
+                        <span class="cert-issuer">Alura</span>
+                    </div>
+                </article>
+                <article class="cert-card">
+                    <div class="cert-icon"><i class="fas fa-language"></i></div>
+                    <div class="cert-info">
+                        <h3 data-i18n="certs.eng.title">Inglês Avançado</h3>
+                        <p data-i18n="certs.eng.desc">Formação em língua inglesa</p>
+                        <span class="cert-issuer">CNA</span>
+                    </div>
+                </article>
+            </div>
+
+            <div class="languages-block">
+                <h3 class="languages-title">
+                    <i class="fas fa-globe"></i> <span data-i18n="langs.title">Idiomas</span>
+                </h3>
+                <div class="languages-grid">
+                    <div class="language-item">
+                        <div class="lang-header">
+                            <span class="lang-name" data-i18n="langs.pt">Português</span>
+                            <span class="lang-level" data-i18n="langs.pt.level">Nativo</span>
+                        </div>
+                        <div class="lang-bar"><div class="lang-progress" style="--p: 100%"></div></div>
+                    </div>
+                    <div class="language-item">
+                        <div class="lang-header">
+                            <span class="lang-name" data-i18n="langs.en">Inglês</span>
+                            <span class="lang-level" data-i18n="langs.en.level">Intermediário</span>
+                        </div>
+                        <div class="lang-bar"><div class="lang-progress" style="--p: 65%"></div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section contact">
+        <div class="container">
+            <div class="section-header centered">
+                <span class="section-number">06.</span>
+                <h2 class="section-title" data-text="Vamos conversar?" data-i18n="contact.title" data-i18n-attr="data-text">Vamos conversar?</h2>
+            </div>
+            <div class="contact-content">
+                <p class="contact-text" data-i18n="contact.text">
+                    Estou em busca de oportunidades de estágio e aberto para colaborações,
+                    trocas de conhecimento ou qualquer conversa sobre tecnologia.
+                    <br>
+                    Se quiser falar comigo, é só mandar uma mensagem!
+                </p>
+                <div class="contact-options">
+                    <a href="mailto:danibm2008@gmail.com" class="contact-card">
+                        <i class="fas fa-envelope"></i>
+                        <span class="contact-label">Email</span>
+                        <span class="contact-value">danibm2008@gmail.com</span>
+                    </a>
+                    <a href="tel:+5511972202090" class="contact-card">
+                        <i class="fas fa-phone"></i>
+                        <span class="contact-label" data-i18n="contact.phone">Telefone</span>
+                        <span class="contact-value">(11) 97220-2090</span>
+                    </a>
+                    <a href="https://www.linkedin.com/in/danielmoraes08/" target="_blank" rel="noopener" class="contact-card">
+                        <i class="fab fa-linkedin"></i>
+                        <span class="contact-label">LinkedIn</span>
+                        <span class="contact-value">/in/danielmoraes08</span>
+                    </a>
+                    <a href="https://github.com/danielmoraes08" target="_blank" rel="noopener" class="contact-card">
+                        <i class="fab fa-github"></i>
+                        <span class="contact-label">GitHub</span>
+                        <span class="contact-value">@danielmoraes08</span>
+                    </a>
+                    <a href="Curriculo.html" target="_blank" class="contact-card contact-cv">
+                        <i class="fas fa-file-lines"></i>
+                        <span class="contact-label" data-i18n="contact.cv.label">Currículo</span>
+                        <span class="contact-value" data-i18n="contact.cv.value">Ver online</span>
+                    </a>
+                </div>
+                <a href="mailto:danibm2008@gmail.com" class="btn btn-primary btn-large">
+                    <i class="fas fa-paper-plane"></i> <span data-i18n="contact.btn">Enviar Mensagem</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p data-i18n="footer.made">By Daniel Moraes</p>
+            <p class="footer-year" data-i18n="footer.rights">© 2026 — Todos os direitos reservados</p>
+        </div>
+    </footer>
+
+    <button class="scroll-top" id="scroll-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="translations.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
